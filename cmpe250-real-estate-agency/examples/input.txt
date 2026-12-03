@@ -1,0 +1,12 @@
+Add h1 500 80
+Add h2 300 120
+Add h3 450 100
+Add h4 900 150
+Search s1 500 100 3
+Buy s1 0
+Update h3 400
+Buy s1 1
+Count
+TotalPrice 500 90
+Close s1
+Remove h9

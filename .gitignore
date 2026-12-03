@@ -6,3 +6,7 @@ out*.pgm
 *.class
 out/
 cmpe160-pacman/src/StdDraw.java
+*.o
+cmpe230-bushell/bushell
+cmpe230-overclocked/overclocked
+my-outputs/

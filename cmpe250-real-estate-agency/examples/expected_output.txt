@@ -1,0 +1,14 @@
+House h1 Added Successfully
+House h2 Added Successfully
+House h3 Added Successfully
+House h4 Added Successfully
+h2 300 120 P1
+h3 450 100 P1
+h1 500 80 P2
+House h2 Sold
+House h3 Updated Successfully
+ERROR
+Count : 3
+TotalPrice is 400
+Search s1 Closed
+ERROR

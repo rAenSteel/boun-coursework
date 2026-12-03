@@ -1,0 +1,28 @@
+Student Ali Kaya (2024001) added.
+Student Ayse Demir (2024002) added.
+Student Can Yilmaz (2024003) added.
+Course cmpe250 added.
+Course math201 added.
+Course cmpe230 added.
+2024001 enrolled in cmpe250.
+2024002 enrolled in cmpe250.
+2024003 enrolled in cmpe250, 2024001 moved to waiting list.
+2024001 enrolled in math201.
+2024001 rejected from cmpe230: time conflict with math201.
+2024002 enrolled in cmpe230.
+Roster for cmpe250 (2/2):
+Enrolled: 2024002 (980), 2024003 (890)
+Waiting: 2024001 (885)
+2024002 dropped cmpe250, 2024001 promoted from waiting list.
+Schedule of 2024001 (Ali Kaya):
+- cmpe250 (Mon 10:00-11:50, eta): ENROLLED
+- math201 (Mon 12:00-13:00, kb): ENROLLED
+Shortest walk from eta to kb is 10 minutes.
+Course occupancy:
+- cmpe230: 1/1 (waiting: 0)
+- cmpe250: 2/2 (waiting: 0)
+- math201: 1/5 (waiting: 0)
+Student registrations:
+- 2024001: cmpe250 (ENROLLED), math201 (ENROLLED)
+- 2024002: cmpe230 (ENROLLED)
+- 2024003: cmpe250 (ENROLLED)

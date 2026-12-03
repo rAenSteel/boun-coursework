@@ -1,0 +1,18 @@
+AddStudent 2024001 Ali Kaya cmpe 2 3.10
+AddStudent 2024002 Ayse Demir cmpe 3 2.80
+AddStudent 2024003 Can Yilmaz math 4 3.90
+AddCourse cmpe250 2 2.00 Mon 10:00 11:50 eta
+AddCourse math201 5 2.50 Mon 12:00 13:00 kb
+AddCourse cmpe230 1 2.00 Mon 12:05 13:00 nh
+Apply 2024001 cmpe250
+Apply 2024002 cmpe250
+Apply 2024003 cmpe250
+Apply 2024001 math201
+Apply 2024001 cmpe230
+Apply 2024002 cmpe230
+GetCourse cmpe250
+Drop 2024002 cmpe250
+GetStudent 2024001
+Route eta kb
+CourseOccupancy
+StudentRegistration
