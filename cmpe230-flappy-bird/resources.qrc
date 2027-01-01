@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/background.png</file>
+        <file>assets/ground.png</file>
+        <file>assets/toppipe.png</file>
+		<file>assets/bottompipe.png</file>
+        <file>assets/bird1.png</file>
+        <file>assets/bird2.png</file>
+		<file>assets/bird3.png</file>
+        <file>assets/scoretable.png</file>
+		<file>assets/bronze.png</file>
+        <file>assets/silver.png</file>
+        <file>assets/gold.png</file>
+    </qresource>
+</RCC>
